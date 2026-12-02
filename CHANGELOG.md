@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.16](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/compare/v0.3.15...v0.3.16) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/golang-jwt/jwt/v5 to v5.4.0 ([#250](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/issues/250)) ([52a29f6](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/commit/52a29f652e82c5116d22f818637bcf0c22e891c0))
+
 ## [0.3.15](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/compare/v0.3.14...v0.3.15) (2026-10-27)
 
 
