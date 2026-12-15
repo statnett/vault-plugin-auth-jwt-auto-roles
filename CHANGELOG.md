@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.17](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/compare/v0.3.16...v0.3.17) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/go-test/deep to v1.2.0 ([#258](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/issues/258)) ([31e32bc](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/commit/31e32bcf8cc3a630290ba65bb9b1bb4911a34669))
+
 ## [0.3.16](https://github.com/statnett/vault-plugin-auth-jwt-auto-roles/compare/v0.3.15...v0.3.16) (2026-12-08)
 
 
